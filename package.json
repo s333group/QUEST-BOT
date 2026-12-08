@@ -1,0 +1,23 @@
+{
+  "name": "discord-quest-selfbot",
+  "version": "1.0.0",
+  "main": "bot.ts",
+  "scripts": {
+    "start": "ts-node bot.ts",
+    "build": "tsc"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "@discordjs/core": "2.4.0",
+    "@discordjs/rest": "2.6.0",
+    "@discordjs/ws": "2.0.4",
+    "discord.js": "^14.26.2",
+    "dotenv": "^16.4.5",
+    "undici": "6.21.3"
+  }
+}

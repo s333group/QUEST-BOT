@@ -1,0 +1,50 @@
+[
+  {
+    "id": "001",
+    "title": "Cooldown reduced to 5 minutes",
+    "description": "The `!quest` cooldown has been lowered from **10 minutes** to **5 minutes**.\n\nYou can now run quests more frequently!",
+    "sent": true
+  },
+  {
+    "id": "002",
+    "title": "Bug Fixes",
+    "description": "Fixed several internal bugs:\n\n> • Removed unused legacy code that caused type conflicts\n> • Fixed quest task type matching (was silently broken for some quest types)\n> • Code is now fully type-safe with zero compile errors",
+    "sent": true
+  },
+  {
+    "id": "003",
+    "title": "New Features",
+    "description": "Three new features have been added:\n\n🎁 **Auto-claim rewards** — After completing a quest with `!quest` or `!questall`, the bot now automatically claims your reward. No extra steps needed!\n\n⏳ **`!cd` command** — Check how much cooldown you have left before your next quest without running any command.\n\n🤖 **`!status` command** — See the bot's uptime, how many users have linked their token, and the current quest watcher stats.",
+    "sent": true
+  },
+  {
+    "id": "004",
+    "title": "!link Token Verification Fix",
+    "description": "Fixed a bug where linking an invalid token with `!link` would still save it, causing `!quest` to fail with a token error.\n\n**What changed:**\n> 🔍 `!link` now tests your token against Discord before saving it — if it doesn't work, you'll be told immediately\n> 🗑️ If a saved token ever expires and causes a 401 error, the bot now **automatically removes it** and tells you to re-link instead of looping on errors",
+    "sent": true
+  },
+  {
+    "id": "005",
+    "title": "New Commands — Stats, Leaderboard & Token Check",
+    "description": "Four new features just dropped:\n\n📊 **`!stats` / `/stats`** — See how many quests you've completed and when you last ran one.\n\n🏆 **`!leaderboard` (`!lb`) / `/leaderboard`** — See the top quest completers on the server. Who's first?\n\n🔍 **`!tokencheck` / `/tokencheck`** — Instantly verify whether your saved token is still valid without running a quest. Expired tokens are removed automatically.\n\n⏰ **Cooldown DM Reminder** — After running `!quest`, the bot will automatically DM you the moment your 5-minute cooldown expires so you never miss a window!",
+    "sent": true
+  },
+  {
+    "id": "006",
+    "title": "Invite & Earn — Free Premium for Inviting Friends!",
+    "description": "Big update just landed! Here's everything that's new:\n\n📨 **Invite & Earn System** — Invite **8 friends** to the server and automatically earn **4 days of free Premium**! Every 8 invites = another 4 days. It stacks!\n\n🔗 **`!invite` / `/invite`** — Get your personal tracked invite link with a progress bar showing how close you are to your next reward.\n\n📊 **`!invites` / `/invites`** — Check your invite count and progress at any time.\n\n🏆 **`!ilb` / `/inviteleaderboard`** — See who's invited the most people on the server.\n\n👤 **`!profile` / `/profile`** — View your full profile card: quests completed, invite count, and premium status all in one place.\n\nYou'll be **automatically notified via DM** each time someone joins with your invite link, and again when you unlock free premium! 🎁",
+    "sent": true
+  },
+  {
+    "id": "007",
+    "title": "Streaks, Notifications, Giveaways & More!",
+    "description": "Another big update! Here's what's new:\n\n🔥 **Daily Quest Streaks** — Complete quests every day to build a streak! Reach milestones to earn bonus premium:\n> • 7-day streak → +1 day free Premium\n> • 14-day streak → +2 days free Premium\n> • 30-day streak → +3 days free Premium\n> • 100-day streak → +7 days free Premium!\nYour streak is shown in `!stats` and `!profile`.\n\n🔔 **`!notify` / `/notify`** — Subscribe to DM alerts whenever a new Discord quest is detected. Never miss a quest again! Run it again to unsubscribe.\n\n🏓 **`!ping` / `/ping`** — Check the bot's current latency.\n\n🎉 **`!giveaway <minutes>`** *(owner only)* — Start a reaction-based giveaway! React 🎉 to enter — the bot automatically picks a winner and grants them 4 days of free Premium.\n\n👋 **Welcome DMs** — New members now get an automatic DM with a getting-started guide.\n\nKeep that streak going! 🔥",
+    "sent": true
+  },
+  {
+    "id": "008",
+    "title": "XP System, Daily Bonus & Reminders!",
+    "description": "Big update just dropped! Here's everything new:\n\n✨ **XP & Level System** — Earn XP every time you complete a quest! Your XP scales with your streak bonus. Level up through 8 ranks:\n> 🌱 Novice → 🔰 Apprentice → ⚔️ Adventurer → 🎯 Expert → 🛡️ Veteran → 💎 Master → 👑 Grandmaster → 🌟 Legend\n\n🌅 **`!daily`** — Claim a free daily XP bonus every 24 hours. The longer your daily check-in streak, the more XP you earn (up to +200 bonus XP per day)!\n\n📊 **`!xp` / `/xp`** — View your current XP, level, rank, and progress bar to the next level.\n\n🏆 **`!xplb`** — XP leaderboard — see who's reached the highest level!\n\n🔥 **`!topstreak`** — Brand-new streak leaderboard showing the hottest active streaks on the server.\n\n⏰ **`!remind <time> [message]`** — Set a personal DM reminder! Examples:\n> `!remind 1h` — remind in 1 hour\n> `!remind 30m do my quests` — custom reminder message\n> `!remind 2h30m` — supports mixed formats\n\nLevel up and dominate the leaderboard! 🎯",
+    "sent": true
+  }
+]
